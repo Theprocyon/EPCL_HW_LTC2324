@@ -1127,9 +1127,18 @@ PartTypes=0
 
 [NetInfos]
 Net1=NetName=NetC?_2|NetColor=clYellow
-Net2=NetName=NetC7_2|NetColor=clYellow
-Net3=NetName=NetU4_1|NetColor=clYellow
-Net4=NetName=VIN+|NetColor=clYellow
+Net2=NetName=NetC11_2|NetColor=clLime
+Net3=NetName=NetC13_2|NetColor=clFuchsia
+Net4=NetName=NetC7_2|NetColor=clYellow
+Net5=NetName=NetU3_3|NetColor=clLime
+Net6=NetName=NetU3_U_analog_frontend_1_3|NetColor=clLime
+Net7=NetName=NetU3_U_analog_frontend_2_3|NetColor=clLime
+Net8=NetName=NetU3_U_analog_frontend_3_3|NetColor=clLime
+Net9=NetName=NetU3_U_analog_frontend_4_3|NetColor=clLime
+Net10=NetName=NetU4_1|NetColor=clYellow
+Net11=NetName=VDD|NetColor=clLime
+Net12=NetName=VIN+|NetColor=clYellow
+Net13=NetName=VIO|NetColor=clFuchsia
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0

@@ -2,9 +2,12 @@
 
 Quad-channel simultaneous sampling ADC board (LTC2324). 
 
-- 16bit quad channel, 2MSps sample rate @ 110MHz Clkin.
+- 16bit quad channel, maximum 2MS/s @ 110MHz Clkin, tested at 10MHz Clkin.
 - high common-mode voltage analog front-end, diff range is ±5V.
-- 1.8V digital I/O voltage level.
+- 1.8V CMOS I/O.
+
+This board is developed for the purpose of fuctional test of FPGA LTC2324 IP.
+high frequency clock operation was not considered in the design.
 
 ## Block Diagram
 
@@ -13,6 +16,9 @@ Quad-channel simultaneous sampling ADC board (LTC2324).
 | ![diagram](docs/R1.0/Diagram.png) |
 
 ## PCB
+
+Tested @ 1.6T 2L PCB
+without impedance control.
 
 |  Top |  Bottom |
 |----------|-------------|
